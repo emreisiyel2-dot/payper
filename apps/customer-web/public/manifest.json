@@ -1,0 +1,16 @@
+{
+  "name": "PAYPER",
+  "short_name": "PAYPER",
+  "description": "QR tabanlı restoran hesap bölme ve ödeme sistemi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#16a34a",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
